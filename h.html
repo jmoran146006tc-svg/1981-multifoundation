@@ -148,10 +148,21 @@
             width: 100%;
             height: 100%;
             object-fit: cover;
-            filter: brightness(40%);
-            background: #0e0c8a;
-
         }
+
+        .cover {
+            background-color: rgb(103, 103, 247);
+        }
+
+        .cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            mix-blend-mode: multiply;
+            opacity: 0.8;
+        }
+
 
         .card-text {
             position: absolute;
@@ -167,6 +178,7 @@
             font-size: 16px;
             margin-bottom: 5px;
         }
+
 
         .main-content {
             max-width: 1200px;
@@ -207,7 +219,6 @@
             background-color: transparent;
             color: whitesmoke;
         }
-
     </style>
 </head>
 
@@ -217,7 +228,7 @@
         <div class="nav-container">
             <div class="logo"><span>BE</span>ADVICES</div>
             <nav>
-                <a href="#" >HOME<select></select></a>
+                <a href="#">HOME<select></select></a>
                 <a href="#">ABOUT<select></select></a>
                 <a href="#">SERVICES<select></select></a>
                 <a href="#">PORTFOLIO<select></select></a>
@@ -238,21 +249,25 @@
 
     <section class="features-wrapper">
         <div class="card">
-            <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg" alt="Innovation">
+            <div class="cover"><img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg"
+                    alt="Innovation"></div>
+
             <div class="card-text">
                 <h3>WE INNOVATE</h3>
                 <p>Creative solutions for growth.</p>
             </div>
         </div>
         <div class="card">
-            <img src="https://images.pexels.com/photos/8546751/pexels-photo-8546751.jpeg" alt="Performance">
+            <div class="cover"><img src="https://images.pexels.com/photos/8546751/pexels-photo-8546751.jpeg"
+                    alt="Performance"></div>
             <div class="card-text">
                 <h3>PERFORMANCE</h3>
                 <p>Data-driven results for you.</p>
             </div>
         </div>
         <div class="card">
-            <img src="https://images.pexels.com/photos/5453848/pexels-photo-5453848.jpeg" alt="Service">
+            <div class="cover"><img src="https://images.pexels.com/photos/5453848/pexels-photo-5453848.jpeg"
+                    alt="Service"></div>
             <div class="card-text">
                 <h3>FULL SERVICE</h3>
                 <p>Comprehensive business support.</p>
@@ -298,4 +313,3 @@
 </body>
 
 </html>
-<!--  -->
