@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url(https://images.pexels.com/photos/15209450/pexels-photo-15209450.jpeg) no-repeat center / cover;
+  font-family: 'Rubik', 'Trebuchet MS', Arial, sans-serif;
+}
+
+.hotwind {
+  position: relative;
+  width: 350px;
+  min-height: 120px;
+  padding: 10px;
+  border-radius: 16px;
+  border: 1px solid black;
+  backdrop-filter: blur(4.3px);
+  background-image: linear-gradient(to bottom right, rgb(119, 119, 119), transparent);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: backdrop-filter 2.5s ease;
+}
+
+.hotwind:hover {
+  backdrop-filter: blur(17.3px);
+}
+
+.hotwind hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid rgb(63, 63, 63);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  animation-name: spinny;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes spinny {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.hotwind h1 {
+  margin: 0;
+  padding: 0;
+}
+
+.field {
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+button {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.login-form,
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.signup,
+.login {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.signup a,
+.login a {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup a:hover,
+.login a:hover {
+  text-decoration: underline;
+}
+
+#signupMessage:empty,
+#loginMessage:empty {
+  display: none;
+}
+
+#signupMessage,
+#loginMessage {
+  font-weight: bold;
+  border-radius: 16px;
+  border: 1px solid black;
+  background-color: whitesmoke;
+  text-align: center;
+}
