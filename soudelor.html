@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Table and Form</title>
+
+  <style>
+    body {
+      text-align: center;
+      background-color: #f2f2d6;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      margin-top: 2rem;
+    }
+
+
+
+    table {
+      border-collapse: collapse;
+      margin: auto;
+    }
+
+    table,
+    th,
+    td {
+      border: 1px solid black;
+      padding: 6px;
+      min-width: 160px;
+      text-align: center;
+    }
+
+    tr:nth-child(even) {
+      background-color: cyan;
+    }
+
+    .tablet {
+      margin-top: 2rem;
+    }
+
+    .regis {
+      margin-top: 5rem;
+      justify-content: center;
+    }
+
+    .form-card {
+      background-color: #ffe6c7;
+      border: 2px solid #555;
+      border-radius: 12px;
+      padding: 2rem 2.5rem;
+      width: 420px;
+      margin: 0 auto;
+    }
+
+    .form-card h2 {
+      margin-top: 0;
+    }
+
+    hr {
+      width: 100%;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+      max-width: 420px;
+      margin: 0 auto;
+      font-size: 14px;
+    }
+
+    .form-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .form-row label {
+      font-size: 14px;
+      white-space: nowrap;
+      margin-right: 0;
+      flex-shrink: 0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="date"],
+    select {
+      font-size: 13px;
+      padding: 4px;
+      min-width: 0;
+    }
+
+    .form-row.stacked {
+      flex-direction: column;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .form-row.stacked label {
+      margin-bottom: 0.25rem;
+      font-size: 14px;
+    }
+
+
+    textarea {
+      resize: none;
+      height: 145%;
+      width: 240%;
+    }
+
+    .inline-options {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .skills {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .submit-row {
+      text-align: center;
+      margin-top: 1rem;
+    }
+
+    button {
+      padding: 6px 16px;
+      background-color: #9cff9c;
+      border: 1px solid #333;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #7ee87e;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>HTML Table and Form</h1>
+  <p>HTML tables allow web developers to arrange data into rows and columns.</p>
+  <p>An HTML form is used to collect user input.</p>
+
+  <div class="tablet">
+    <p><strong>Product List</strong></p>
+
+    <table>
+      <tr>
+        <th>Product Number</th>
+        <th>Product Name</th>
+        <th>Brand</th>
+        <th>Price</th>
+        <th>Warranty</th>
+        <th>Stock</th>
+      </tr>
+      <tr>
+        <td><b>Product 1</b></td>
+        <td>Laptop</td>
+        <td>Acer</td>
+        <td>P50,000</td>
+        <td>1 year</td>
+        <td>Available</td>
+      </tr>
+      <tr>
+        <td><b>Product 2</b></td>
+        <td>Table</td>
+        <td>Apple</td>
+        <td>P49,099</td>
+        <td>2 years</td>
+        <td>Limited</td>
+      </tr>
+      <tr>
+        <td><b>Product 3</b></td>
+        <td>Laptop</td>
+        <td>Asus</td>
+        <td>P99,999</td>
+        <td>1 year</td>
+        <td>Available</td>
+      </tr>
+      <tr>
+        <td rowspan="2"><b>Product 4</b></td>
+        <td>Smartphone</td>
+        <td>Samsung</td>
+        <td>P54,999</td>
+        <td>1 year</td>
+        <td>Limited</td>
+      </tr>
+      <tr>
+        <td>Smartphone</td>
+        <td>Realme</td>
+        <td>P32,789</td>
+        <td>1 year</td>
+        <td>Available</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="regis">
+    <div class="form-card">
+      <h2>Registration Form</h2>
+      <hr>
+
+      <form>
+        <div class="form-row">
+          <label>First Name:</label>
+          <input type="text" placeholder="Enter your first name">
+        </div>
+
+        <div class="form-row">
+          <label>Last Name:</label>
+          <input type="text" placeholder="Enter your last name">
+        </div>
+
+        <div class="form-row">
+          <label>Email:</label>
+          <input type="email" placeholder="example@gmail.com">
+        </div>
+
+        <div class="form-row">
+          <label>Password:</label>
+          <input type="password" placeholder="Enter your password">
+        </div>
+
+        <div class="form-row">
+          <label>Birthdate:</label>
+          <input type="date">
+        </div>
+
+        <div class="form-row stacked">
+          <label>Gender:</label>
+          <div class="inline-options">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+          </div>
+        </div>
+
+
+        <div class="form-row">
+          <label>Course:</label>
+          <select>
+            <option>-- Select Course --</option>
+            <option>BSIT</option>
+            <option>BSCS</option>
+            <option>BSIS</option>
+          </select>
+        </div>
+
+        <div class="form-row stacked">
+          <label>Skills:</label>
+          <div class="skills">
+            <input type="checkbox"> Java
+            <input type="checkbox"> Python
+            <input type="checkbox"> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript
+          </div>
+        </div>
+
+        <div class="form-row stacked">
+          <label>Address:</label>
+          <textarea id="textile" placeholder="Enter your address"></textarea>
+        </div>
+
+        <div class="submit-row">
+           <button type="submit" onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(textile.value))">Submit</button> -->
+        </div>
+      </form>
+    </div>
+  </div>
+
+</body>
+
+</html>
